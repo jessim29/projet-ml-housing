@@ -36,4 +36,4 @@ Le modèle Random Forest améliore fortement les performances en capturant des r
 ## Améliorations futures possibles
 - Tester d'autres algorithmes ensemblistes (XGBoost, LightGBM).
 - Pousser le Feature Engineering (ex: créer une variable `nombre_moyen_pieces_par_habitant`).
-- Déployer le modèle via une API (Flask / FastAPI) ou une interface web (Streamlit).
+- Déployer le modèle via une API (Flask / FastAPI) ou une interface web (Streamlit).# projet-ml-housing
